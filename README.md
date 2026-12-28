@@ -1,0 +1,2 @@
+# ClauseGuard-Unfair-Clause-Detection-in-Agreements-using-NLP-
+ClauseGuard is an AI-powered application designed to identify unfair, biased, and potentially risky clauses in legal agreements and contracts using Natural Language Processing (NLP) and Machine Learning.The system analyzes uploaded legal documents, such as rental agreements, employment contracts, business agreements, and terms and conditions, 
